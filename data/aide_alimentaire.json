@@ -1,6 +1,147 @@
 {
  "genere_le": "2026-12-04",
- "rayon_km": 10.0,
- "nombre": 0,
- "services": []
+ "rayon_km": 25.0,
+ "nombre": 2,
+ "services": [
+  {
+   "id": "dora--e252685e-0ef1-41df-bab5-14dba9efbe45",
+   "structure_id": "dora--c754ffa6-4422-4e7a-b49b-ac74456f0cdc",
+   "source": "dora",
+   "nom": "SERVICE AIDE ALIMENTAIRE",
+   "conditions_acces": null,
+   "description": "L’aide alimentaire, attribuée selon les ressources et la situation de la personne ou de la famille, consiste en la distribution de colis 1 à 3 fois par mois. Les usagers doivent se présenter à l’accueil de jour, et le contenu varie selon les stocks et les besoins.\n\nL’aide alimentaire est proposée aux personnes et aux familles en fonction de leurs ressources et de leur situation personnelle. Elle vise à répondre à des besoins essentiels, à soutenir les ménages en difficulté et à prévenir la précarité alimentaire.\n\nLa distribution se fait sous forme de colis alimentaires, remis une à trois fois par mois selon la situation évaluée de l’usager ou de la famille. Le contenu des colis peut varier en fonction des stocks disponibles et des besoins identifiés.\n\nPour bénéficier de ce service, les personnes doivent se présenter directement à l’accueil de jour, ce qui permet à l’équipe d’accueillir, d’évaluer la situation et de proposer un accompagnement adapté. Cette étape est indispensable pour garantir que chaque usager reçoive une aide alimentaire personnalisée et sécurisée.",
+   "type": "aide-materielle",
+   "thematiques": [
+    "equipement-et-alimentation--alimentation"
+   ],
+   "frais": "gratuit",
+   "frais_precisions": null,
+   "publics": [
+    "tous-publics"
+   ],
+   "publics_precisions": null,
+   "commune": "Lille",
+   "code_postal": "59000",
+   "code_insee": "59350",
+   "adresse": "81 Rue Barthélémy Delespaul",
+   "complement_adresse": null,
+   "longitude": 3.061809,
+   "latitude": 50.6242,
+   "horaires_accueil": null,
+   "lien_source": "https://dora.inclusion.gouv.fr/services/societe-saint-vincen-service-aide-aliment",
+   "telephone": null,
+   "courriel": null,
+   "contact_nom_prenom": null,
+   "date_maj": 1767571200000,
+   "lien_mobilisation": null,
+   "mobilisable_par": [
+    "usagers",
+    "professionnels"
+   ],
+   "mobilisation_precisions": null,
+   "modes_accueil": [
+    "en-presentiel"
+   ],
+   "modes_mobilisation": [
+    "se-presenter",
+    "telephoner"
+   ],
+   "zone_eligibilite": [
+    "59350"
+   ],
+   "volume_horaire_hebdomadaire": null,
+   "nombre_semaines": null,
+   "score_qualite": 0.97,
+   "distance_roubaix_km": 11.01,
+   "structure_siret": "83133352100019",
+   "structure_nom": "SOCIETE SAINT VINCENT DE PAUL ACCUEIL FREDERIC OZANAM-LILLE",
+   "structure_commune": "Lille",
+   "structure_code_postal": "59000",
+   "structure_code_insee": "59350",
+   "structure_adresse": "81 Rue Barthélémy Delespaul",
+   "structure_complement_adresse": null,
+   "structure_longitude": 3.061809,
+   "structure_latitude": 50.6242,
+   "structure_telephone": null,
+   "structure_courriel": null,
+   "structure_site_web": null,
+   "structure_description": "L’accueil de jour est un espace ouvert à destination des personnes en situation de précarité, avec ou sans domicile. Il vise à répondre aux besoins fondamentaux, sociaux, sanitaires et administratifs des personnes accueillies, tout en offrant un lieu d’écoute, de répit et d’orientation. L’accompagnement proposé repose sur une approche globale, bienveillante et inconditionnelle, en lien avec les valeurs de solidarité portées par la Société Saint-Vincent-de-Paul.\n\nL’accueil de jour propose un accompagnement social (assuré conjointement par différents travailleurs sociaux) dans les diverses démarches, en tenant compte de la situation, du parcours et des besoins spécifiques de chaque personne, notamment la création de dossiers SIAO / 115, l’orientation vers des dispositifs d’hébergement ou d’insertion adaptés, ainsi que l’aide à la constitution de différents dossiers administratifs favorisant l’accès aux droits.\n\nUn dépannage alimentaire est proposé. Cette aide est accordée en fonction des conditions d’hébergement et des ressources des personnes accueillies. Les usagers sont invités à se munir d’un sac lors de la distribution.\n\nUne aide vestimentaire est mise en place par les bénévoles. Elle est accessible de manière régulière, selon la situation des personnes (sans domicile ou disposant d’un logement). Une participation financière est demandée et les personnes doivent apporter un sac pour le transport des vêtements.\n\nL’accueil de jour met à disposition des services d’hygiène comprenant l’accès aux douches et à une bagagerie une fois par jour. Un service de laverie est également proposé aux personnes sans domicile, accessible sur rendez-vous.\n\nUn accès aux soins est assuré grâce à l’intervention d’un médecin bénévole. Par ailleurs, un accompagnement psychologique est proposé par la psychologue de l’équipe Diogène, uniquement sur rendez-vous, afin d’apporter un soutien adapté aux personnes en situation de grande vulnérabilité.\n\nDes ateliers santé et bien-être sont régulièrement organisés et animés par différents professionnels. Ces ateliers visent à favoriser la prévention, le bien-être et l’autonomie des personnes accueillies. L’inscription et les informations relatives aux dates et aux thématiques se font auprès de l’accueil de jour.\n\nDes actions d’apprentissage du français sont proposées par des bénévoles, sous forme de cours de français et d’ateliers de conversation. Ces actions ont pour objectif de favoriser l’autonomie, l’insertion sociale et l’accès aux droits. L’inscription se fait auprès de l’accueil de jour, certaines activités étant accessibles sur liste d’attente.\n\nUn accompagnement à l’initiation informatique est également proposé par un bénévole, afin de permettre aux personnes de développer des compétences numériques de base utiles dans les démarches administratives et la vie quotidienne. L’accès à cet accompagnement se fait sur liste d’attente.\n\nEnfin, un service de coiffure est mis à disposition des personnes accueillies.",
+   "structure_source": "dora",
+   "structure_date_maj": 1765843200000,
+   "structure_lien_source": "https://dora.inclusion.gouv.fr/structures/societe-saint-vincen",
+   "structure_horaires_accueil": "Mo 08:45-12:00,13:15-16:30;Tu 08:45-12:00,13:15-16:30;We 13:15-16:30;Th 08:45-12:00,13:15-16:30;Fr 08:45-12:00,13:15-16:30",
+   "structure_accessibilite_lieu": null,
+   "structure_reseaux_porteurs": null
+  },
+  {
+   "id": "dora--71b9155c-acf8-4214-9499-d1c7c299c557",
+   "structure_id": "dora--c754ffa6-4422-4e7a-b49b-ac74456f0cdc",
+   "source": "dora",
+   "nom": "SERVICE VESTIAIRE SOLIDAIRE",
+   "conditions_acces": null,
+   "description": "Le vestiaire solidaire permet aux personnes sans domicile d’accéder aux vêtements 1 fois tous les 2 mois et aux personnes logées 1 fois tous les 3 mois. \nSac à apporter, participation minimale 1€, accessible aux personnes à mobilité réduite, inscription à l’accueil.\n\nLe vestiaire solidaire permet aux personnes en situation de précarité d’accéder à des vêtements adaptés à leurs besoins.\n\nPour les personnes sans domicile : accès 1 fois tous les 2 mois.\n\nPour les personnes disposant d’un logement : accès 1 fois tous les 3 mois.\n\nChaque personne doit apporter un sac pour emporter les vêtements sélectionnés. Une participation financière minimale de 1€ par personne peut être demandée, afin de soutenir le fonctionnement du service.\n\nLe vestiaire est accessible aux personnes à mobilité réduite. Pour bénéficier de cette prestation, il est nécessaire de se rapprocher de l’accueil de jour.",
+   "type": "aide-materielle",
+   "thematiques": [
+    "equipement-et-alimentation--habillement"
+   ],
+   "frais": "gratuit",
+   "frais_precisions": null,
+   "publics": [
+    "tous-publics"
+   ],
+   "publics_precisions": null,
+   "commune": "Lille",
+   "code_postal": "59000",
+   "code_insee": "59350",
+   "adresse": "81 Rue Barthélémy Delespaul",
+   "complement_adresse": null,
+   "longitude": 3.061809,
+   "latitude": 50.6242,
+   "horaires_accueil": null,
+   "lien_source": "https://dora.inclusion.gouv.fr/services/societe-saint-vincen-service-vestiaire-so",
+   "telephone": null,
+   "courriel": null,
+   "contact_nom_prenom": null,
+   "date_maj": 1767571200000,
+   "lien_mobilisation": null,
+   "mobilisable_par": [
+    "usagers",
+    "professionnels"
+   ],
+   "mobilisation_precisions": null,
+   "modes_accueil": [
+    "en-presentiel"
+   ],
+   "modes_mobilisation": [
+    "se-presenter",
+    "telephoner"
+   ],
+   "zone_eligibilite": [
+    "59350"
+   ],
+   "volume_horaire_hebdomadaire": null,
+   "nombre_semaines": null,
+   "score_qualite": 0.97,
+   "distance_roubaix_km": 11.01,
+   "structure_siret": "83133352100019",
+   "structure_nom": "SOCIETE SAINT VINCENT DE PAUL ACCUEIL FREDERIC OZANAM-LILLE",
+   "structure_commune": "Lille",
+   "structure_code_postal": "59000",
+   "structure_code_insee": "59350",
+   "structure_adresse": "81 Rue Barthélémy Delespaul",
+   "structure_complement_adresse": null,
+   "structure_longitude": 3.061809,
+   "structure_latitude": 50.6242,
+   "structure_telephone": null,
+   "structure_courriel": null,
+   "structure_site_web": null,
+   "structure_description": "L’accueil de jour est un espace ouvert à destination des personnes en situation de précarité, avec ou sans domicile. Il vise à répondre aux besoins fondamentaux, sociaux, sanitaires et administratifs des personnes accueillies, tout en offrant un lieu d’écoute, de répit et d’orientation. L’accompagnement proposé repose sur une approche globale, bienveillante et inconditionnelle, en lien avec les valeurs de solidarité portées par la Société Saint-Vincent-de-Paul.\n\nL’accueil de jour propose un accompagnement social (assuré conjointement par différents travailleurs sociaux) dans les diverses démarches, en tenant compte de la situation, du parcours et des besoins spécifiques de chaque personne, notamment la création de dossiers SIAO / 115, l’orientation vers des dispositifs d’hébergement ou d’insertion adaptés, ainsi que l’aide à la constitution de différents dossiers administratifs favorisant l’accès aux droits.\n\nUn dépannage alimentaire est proposé. Cette aide est accordée en fonction des conditions d’hébergement et des ressources des personnes accueillies. Les usagers sont invités à se munir d’un sac lors de la distribution.\n\nUne aide vestimentaire est mise en place par les bénévoles. Elle est accessible de manière régulière, selon la situation des personnes (sans domicile ou disposant d’un logement). Une participation financière est demandée et les personnes doivent apporter un sac pour le transport des vêtements.\n\nL’accueil de jour met à disposition des services d’hygiène comprenant l’accès aux douches et à une bagagerie une fois par jour. Un service de laverie est également proposé aux personnes sans domicile, accessible sur rendez-vous.\n\nUn accès aux soins est assuré grâce à l’intervention d’un médecin bénévole. Par ailleurs, un accompagnement psychologique est proposé par la psychologue de l’équipe Diogène, uniquement sur rendez-vous, afin d’apporter un soutien adapté aux personnes en situation de grande vulnérabilité.\n\nDes ateliers santé et bien-être sont régulièrement organisés et animés par différents professionnels. Ces ateliers visent à favoriser la prévention, le bien-être et l’autonomie des personnes accueillies. L’inscription et les informations relatives aux dates et aux thématiques se font auprès de l’accueil de jour.\n\nDes actions d’apprentissage du français sont proposées par des bénévoles, sous forme de cours de français et d’ateliers de conversation. Ces actions ont pour objectif de favoriser l’autonomie, l’insertion sociale et l’accès aux droits. L’inscription se fait auprès de l’accueil de jour, certaines activités étant accessibles sur liste d’attente.\n\nUn accompagnement à l’initiation informatique est également proposé par un bénévole, afin de permettre aux personnes de développer des compétences numériques de base utiles dans les démarches administratives et la vie quotidienne. L’accès à cet accompagnement se fait sur liste d’attente.\n\nEnfin, un service de coiffure est mis à disposition des personnes accueillies.",
+   "structure_source": "dora",
+   "structure_date_maj": 1765843200000,
+   "structure_lien_source": "https://dora.inclusion.gouv.fr/structures/societe-saint-vincen",
+   "structure_horaires_accueil": "Mo 08:45-12:00,13:15-16:30;Tu 08:45-12:00,13:15-16:30;We 13:15-16:30;Th 08:45-12:00,13:15-16:30;Fr 08:45-12:00,13:15-16:30",
+   "structure_accessibilite_lieu": null,
+   "structure_reseaux_porteurs": null
+  }
+ ]
 }
