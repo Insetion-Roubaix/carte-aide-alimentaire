@@ -84,7 +84,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("services", help="fichier « services » data·inclusion (.parquet, .csv, .json)")
     ap.add_argument("--structures", help="fichier « structures » (facultatif)")
-    ap.add_argument("--rayon-km", type=float, default=10.0)
+    ap.add_argument("--rayon-km", type=float, default=25.0)
     ap.add_argument("--sortie", default="data/aide_alimentaire.json")
     ap.add_argument("--sortie-large", default="data/aide_alimentaire_large.json")
     ap.add_argument("--tout-mode", action="store_true", help="ne pas limiter à l'accueil en présentiel")
@@ -97,6 +97,31 @@ def main():
     print("  colonnes :", ", ".join(map(str, df.columns)))
     if "source" in df.columns:
         print("  Sources dans tout le fichier (France) :\n" + comptes(df["source"], 20))
+
+    # --- diagnostic élargi : où est l'aide alimentaire dans le fichier ? ---
+    if "thematiques" in df.columns:
+        est_alim = textes(df, "thematiques").str.contains("alimentation", case=False, regex=False)
+        print(f"\nServices « alimentation » dans tout le fichier : {int(est_alim.sum())}")
+        if "source" in df.columns:
+            print("  par source :\n" + comptes(df.loc[est_alim, "source"], 20))
+        if "code_postal" in df.columns:
+            dep = textes(df, "code_postal").str.strip().str[:2]
+            a59 = est_alim & (dep == "59")
+            print(f"  dont département 59 : {int(a59.sum())}")
+            if "source" in df.columns:
+                print("    par source :\n" + comptes(df.loc[a59, "source"]))
+            tcol = "type" if "type" in df.columns else ("types" if "types" in df.columns else None)
+            if tcol:
+                print("    par type :\n" + comptes(textes(df[a59], tcol)))
+        if "zone_eligibilite" in df.columns:
+            ze = textes(df, "zone_eligibilite")
+            couvre = ze.str.contains('"59512"', regex=False) | ze.str.contains('"200093201"', regex=False)
+            ac = est_alim & couvre
+            print(f"  dont zone d'éligibilité couvrant Roubaix ou la MEL (59512 / 200093201) : {int(ac.sum())}")
+            if "source" in df.columns:
+                print("    par source :\n" + comptes(df.loc[ac, "source"]))
+            for _, r in df[ac].head(15).iterrows():
+                print(f"    - {r.get('source')} | {r.get('nom')} | {r.get('commune')} | {r.get('type', r.get('types'))}")
 
     # --- zone : rayon autour de Roubaix, sinon commune de Roubaix ---
     lat = pd.to_numeric(df.get("latitude"), errors="coerce")
