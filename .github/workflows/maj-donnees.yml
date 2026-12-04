@@ -1,0 +1,52 @@
+# À placer dans le dépôt GitHub : .github/workflows/maj-donnees.yml
+# Met à jour data/aide_alimentaire.json chaque lundi (et à la demande) à partir
+# des fichiers ouverts data·inclusion. Netlify redéploie le site à chaque commit.
+#
+# Réglage à faire une fois, dans GitHub : Settings > Secrets and variables > Actions > Variables
+#   SERVICES_URL    (obligatoire) adresse du fichier « services » au format PARQUET
+#   STRUCTURES_URL  (facultatif)  adresse du fichier « structures » au format PARQUET
+name: Mise à jour des données d'aide alimentaire
+
+on:
+  schedule:
+    - cron: "0 5 * * 1"   # chaque lundi à 5 h UTC
+  workflow_dispatch:       # bouton « Run workflow » pour lancer à la main
+
+permissions:
+  contents: write
+
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer les dépendances
+        run: pip install pandas pyarrow
+
+      - name: Télécharger et filtrer
+        env:
+          SERVICES_URL: ${{ vars.SERVICES_URL }}
+          STRUCTURES_URL: ${{ vars.STRUCTURES_URL }}
+        run: |
+          set -e
+          test -n "$SERVICES_URL" || { echo "Variable SERVICES_URL manquante"; exit 1; }
+          curl -fL "$SERVICES_URL" -o services.parquet
+          ARGS=""
+          if [ -n "$STRUCTURES_URL" ]; then
+            curl -fL "$STRUCTURES_URL" -o structures.parquet
+            ARGS="--structures structures.parquet"
+          fi
+          mkdir -p data
+          python scripts/extraire_aide_alimentaire.py services.parquet $ARGS --sortie data/aide_alimentaire.json
+
+      - name: Enregistrer le résultat
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/aide_alimentaire.json
+          git diff --cached --quiet || (git commit -m "Mise à jour des données" && git push)
