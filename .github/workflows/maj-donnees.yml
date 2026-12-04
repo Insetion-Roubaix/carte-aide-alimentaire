@@ -1,5 +1,5 @@
 # À placer dans le dépôt GitHub : .github/workflows/maj-donnees.yml
-# Met à jour data/aide_alimentaire.json chaque lundi (et à la demande) à partir
+# Met à jour data/aide_alimentaire.json et data/aide_alimentaire_large.json chaque lundi (et à la demande) à partir
 # des fichiers ouverts data·inclusion. Netlify redéploie le site à chaque commit.
 #
 # Réglage à faire une fois, dans GitHub : Settings > Secrets and variables > Actions > Variables
@@ -42,11 +42,11 @@ jobs:
             ARGS="--structures structures.parquet"
           fi
           mkdir -p data
-          python scripts/extraire_aide_alimentaire.py services.parquet $ARGS --sortie data/aide_alimentaire.json
+          python scripts/extraire_aide_alimentaire.py services.parquet $ARGS
 
       - name: Enregistrer le résultat
         run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
-          git add data/aide_alimentaire.json
+          git add data/*.json
           git diff --cached --quiet || (git commit -m "Mise à jour des données" && git push)
